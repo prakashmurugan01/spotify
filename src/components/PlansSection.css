@@ -1,0 +1,28 @@
+.plans-section {
+  background-color: #121212; /* Spotify dark background */
+}
+
+.payment-icon {
+  width: 50px;
+  height: auto;
+  background-color: white;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.more-link {
+  color: white;
+  text-decoration: underline;
+}
+
+.more-link:hover {
+  color: #1db954; /* Spotify green */
+}
+.plan-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}

@@ -1,0 +1,283 @@
+.navbar {
+  background: linear-gradient(135deg, #191414 0%, #000000 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbar:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Logo Section */
+.navbar .d-flex.align-items-center img {
+  transition: transform 0.3s ease;
+  filter: brightness(1.1);
+}
+
+.navbar .d-flex.align-items-center:hover img {
+  transform: scale(1.05);
+}
+
+.navbar .fw-bold {
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #1db954 !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Mobile Menu Button */
+.navbar-toggler {
+  border: none !important;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.navbar-toggler:hover {
+  background: rgba(29, 185, 84, 0.2) !important;
+  transform: scale(1.05);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(29, 185, 84, 0.5);
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.navbar-toggler-icon.active {
+  transform: rotate(90deg);
+}
+
+/* Navigation Links Container */
+.navbar-nav {
+  align-items: center;
+}
+
+/* Individual Nav Items */
+.nav-item {
+  position: relative;
+  margin: 0 2px;
+}
+
+.nav-link {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  padding: 8px 16px !important;
+  border-radius: 25px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-transform: capitalize;
+}
+
+.nav-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s;
+}
+
+.nav-link:hover::before {
+  left: 100%;
+}
+
+.nav-link:hover {
+  color: #1db954 !important;
+  background: rgba(29, 185, 84, 0.1);
+  transform: translateY(-1px);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Active Link Styles */
+.nav-link.active {
+  background: linear-gradient(135deg, #1db954, #1ed760);
+  color: #000 !important;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(29, 185, 84, 0.4);
+}
+
+.nav-link.active:hover {
+  background: linear-gradient(135deg, #1ed760, #1fdf64);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(29, 185, 84, 0.6);
+}
+
+/* Login Button Special Styling */
+.btn-success {
+  background: linear-gradient(135deg, #1db954, #1ed760) !important;
+  border: none !important;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 10px 20px !important;
+  border-radius: 25px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(29, 185, 84, 0.3);
+  color: #000 !important;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #1ed760, #1fdf64) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(29, 185, 84, 0.4);
+  color: #000 !important;
+}
+
+.btn-success:active {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(29, 185, 84, 0.3);
+}
+
+.btn-success.active {
+  background: linear-gradient(135deg, #17a74a, #1db954) !important;
+  box-shadow: 0 2px 8px rgba(23, 167, 74, 0.4);
+}
+
+/* Mobile Menu Styles */
+@media (max-width: 991.98px) {
+  .navbar-nav.d-flex.flex-column {
+    background: linear-gradient(180deg, #191414 0%, #000000 100%) !important;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    animation: slideDown 0.3s ease-out;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .nav-item {
+    width: 100%;
+    margin: 2px 0;
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: left;
+    border-radius: 8px;
+    margin: 2px 0;
+  }
+
+  .btn-success {
+    margin-top: 8px;
+    text-align: center;
+    border-radius: 8px;
+  }
+}
+
+/* Desktop Enhancements */
+@media (min-width: 992px) {
+  .navbar-nav {
+    gap: 4px;
+  }
+
+  .nav-link {
+    white-space: nowrap;
+  }
+}
+
+/* Smooth Focus States for Accessibility */
+.nav-link:focus,
+.btn-success:focus,
+.navbar-toggler:focus {
+  outline: 2px solid #1db954;
+  outline-offset: 2px;
+}
+
+/* Loading Animation for Logo */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.navbar .fw-bold {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Hover Effects for Better UX */
+.navbar-nav li:hover {
+  z-index: 2;
+}
+
+/* Custom Scrollbar for Mobile Menu */
+.navbar-nav::-webkit-scrollbar {
+  width: 4px;
+}
+
+.navbar-nav::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-nav::-webkit-scrollbar-thumb {
+  background: #1db954;
+  border-radius: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .navbar {
+    background: #000 !important;
+    border-bottom: 2px solid #1db954;
+  }
+
+  .nav-link {
+    border: 1px solid transparent;
+  }
+
+  .nav-link:hover,
+  .nav-link:focus {
+    border-color: #1db954;
+    background: #1db954;
+    color: #000 !important;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .navbar,
+  .nav-link,
+  .btn-success,
+  .navbar-toggler,
+  .navbar-toggler-icon {
+    transition: none;
+  }
+
+  .nav-link::before {
+    display: none;
+  }
+
+  .fw-bold {
+    animation: none;
+  }
+}
